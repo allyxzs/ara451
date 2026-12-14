@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="ARA 451 Antena: nota 36 de 100, faixa E, 13 achados, 2 canais órfãos">
+  <rect width="820" height="460" fill="#f3e5c3"/>
+  <rect x="14" y="14" width="792" height="432" rx="26" fill="#efe0ba" stroke="#6d4c2f" stroke-width="5"/>
+  <text x="56" y="62" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold" fill="#3b2a18">ARA 451 · Antena</text>
+  <text x="56" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#6d4c2f">No ar, sem cair. — 6 arquivos · 5 conexões · 5 canais</text>
+  <rect x="620" y="34" width="144" height="42" rx="6" fill="#7a1710"/>
+  <text x="692" y="63" font-family="'Courier New', monospace" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffd9d2">ON AIR</text>
+  <rect x="56" y="108" width="708" height="26" rx="13" fill="#fff8e1" stroke="#6d4c2f" stroke-width="2"/>
+  <rect x="56" y="108" width="255" height="26" rx="13" fill="#c96a12" opacity="0.55"/>
+  <line x1="311" y1="100" x2="311" y2="142" stroke="#b3261e" stroke-width="4"/>
+  <text x="56" y="158" font-size="13" fill="#5a4630">0 · fora do ar</text>
+  <text x="764" y="158" font-size="13" text-anchor="end" fill="#5a4630">100 · sinal limpo</text>
+  <text x="410" y="158" font-size="15" font-weight="bold" text-anchor="middle" fill="#3b2a18">nota 36/100 · faixa E (chiado forte)</text>
+  <text x="56" y="183" font-size="15" fill="#3b2a18">alta</text>
+  <rect x="210" y="168" width="113" height="20" rx="3" fill="#b3261e"/>
+  <text x="335" y="183" font-size="15" font-weight="bold" fill="#3b2a18">3</text>
+  <text x="56" y="217" font-size="15" fill="#3b2a18">média</text>
+  <rect x="210" y="202" width="300" height="20" rx="3" fill="#c96a12"/>
+  <text x="522" y="217" font-size="15" font-weight="bold" fill="#3b2a18">8</text>
+  <text x="56" y="251" font-size="15" fill="#3b2a18">baixa</text>
+  <rect x="210" y="236" width="75" height="20" rx="3" fill="#8a6d1f"/>
+  <text x="297" y="251" font-size="15" font-weight="bold" fill="#3b2a18">2</text>
+  <text x="56" y="285" font-size="15" fill="#3b2a18">canais pareados</text>
+  <rect x="210" y="270" width="113" height="20" rx="3" fill="#2e6b34"/>
+  <text x="335" y="285" font-size="15" font-weight="bold" fill="#3b2a18">3</text>
+  <text x="56" y="319" font-size="15" fill="#3b2a18">canais órfãos</text>
+  <rect x="210" y="304" width="75" height="20" rx="3" fill="#6d4c2f"/>
+  <text x="297" y="319" font-size="15" font-weight="bold" fill="#3b2a18">2</text>
+  <text x="580" y="188" font-size="15" font-weight="bold" fill="#3b2a18">backoff de referência</text>
+  <text x="580" y="208" font-size="12" fill="#5a4630">base 1000 ms · teto 30000 ms</text>
+  <line x1="572" y1="330" x2="790" y2="330" stroke="#6d4c2f" stroke-width="2"/>
+  <polyline points="580,326 608,321 636,313 664,295 692,261 720,200 748,200 776,200" fill="none" stroke="#b3261e" stroke-width="3"/>
+  <text x="580" y="352" font-size="11" text-anchor="middle" fill="#5a4630">1</text>
+  <text x="608" y="352" font-size="11" text-anchor="middle" fill="#5a4630">2</text>
+  <text x="636" y="352" font-size="11" text-anchor="middle" fill="#5a4630">3</text>
+  <text x="664" y="352" font-size="11" text-anchor="middle" fill="#5a4630">4</text>
+  <text x="692" y="352" font-size="11" text-anchor="middle" fill="#5a4630">5</text>
+  <text x="720" y="352" font-size="11" text-anchor="middle" fill="#5a4630">6</text>
+  <text x="748" y="352" font-size="11" text-anchor="middle" fill="#5a4630">7</text>
+  <text x="776" y="352" font-size="11" text-anchor="middle" fill="#5a4630">8</text>
+  <text x="580" y="376" font-size="12" fill="#5a4630">tentativa → espera dobra até o teto</text>
+  <text x="56" y="424" font-family="'Courier New', monospace" font-size="13" fill="#5a4630">achados 13 (3 alta · 8 média · 2 baixa) · reconexão 2/3 clientes · heartbeat 3/4 pontas</text>
+</svg>

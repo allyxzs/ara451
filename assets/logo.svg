@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logotipo do ARA 451 Antena: torre de transmissão de rádio antigo com ondas saindo do topo, sobre mostrador creme em arco de madeira">
+  <rect width="240" height="240" rx="34" fill="#5d3a1c"/>
+  <path d="M28 212 L28 118 A92 92 0 0 1 212 118 L212 212 Z" fill="#f6e8c4" stroke="#3a2413" stroke-width="5"/>
+  <g stroke="#6d4c2f" stroke-width="6" stroke-linecap="round">
+    <line x1="120" y1="66" x2="86" y2="196"/>
+    <line x1="120" y1="66" x2="154" y2="196"/>
+    <line x1="102" y1="130" x2="138" y2="130"/>
+    <line x1="94" y1="164" x2="146" y2="164"/>
+    <line x1="102" y1="130" x2="146" y2="164"/>
+    <line x1="138" y1="130" x2="94" y2="164"/>
+  </g>
+  <circle cx="120" cy="58" r="10" fill="#b3261e" stroke="#5d0f08" stroke-width="3"/>
+  <g fill="none" stroke="#c96a12" stroke-width="6" stroke-linecap="round">
+    <path d="M92 38 A40 40 0 0 1 148 38"/>
+    <path d="M74 24 A64 64 0 0 1 166 24"/>
+  </g>
+  <rect x="62" y="196" width="116" height="22" rx="5" fill="#8c1a10"/>
+  <text x="120" y="212" font-family="'Courier New', monospace" font-size="15" font-weight="bold" letter-spacing="3" text-anchor="middle" fill="#ffe3de">451</text>
+</svg>

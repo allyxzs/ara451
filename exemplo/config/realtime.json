@@ -1,0 +1,6 @@
+{
+  "reconnectionAttempts": -1,
+  "heartbeatMs": 0,
+  "pingIntervalMs": 90000,
+  "canalPadrao": "chat:mensagens"
+}
